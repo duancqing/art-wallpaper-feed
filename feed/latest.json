@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-30 09:55",
+  "repo": "duancqing/art-wallpaper-feed",
+  "count": 5,
+  "items": [
+    {
+      "id": 135336,
+      "title_zh": "Berthe Morisot with a Muff",
+      "title_en": "Berthe Morisot with a Muff",
+      "artist_zh": "爱德华·马奈",
+      "artist_en": "Édouard Manet",
+      "year": "c. 1871–72",
+      "technique": "oil on canvas",
+      "details_url": "https://clevelandart.org/art/1958.34",
+      "sent_at": "2026-12-30 09:55",
+      "image_file": "135336.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/135336.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/135336.jpg",
+        "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg"
+      ]
+    },
+    {
+      "id": 142298,
+      "title_zh": "Antiochus and Stratonice",
+      "title_en": "Antiochus and Stratonice",
+      "artist_zh": "安格尔",
+      "artist_en": "Jean-Auguste-Dominique Ingres",
+      "year": "c. 1838",
+      "technique": "oil on linen",
+      "details_url": "https://clevelandart.org/art/1966.13",
+      "sent_at": "2026-12-30 09:51",
+      "image_file": "142298.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/142298.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/142298.jpg",
+        "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg"
+      ]
+    },
+    {
+      "id": 146752,
+      "title_zh": "Return from the Fields",
+      "title_en": "Return from the Fields",
+      "artist_zh": "让-弗朗索瓦·米勒",
+      "artist_en": "Jean-François Millet",
+      "year": "c. 1846–47",
+      "technique": "oil on fabric",
+      "details_url": "https://clevelandart.org/art/1972.19",
+      "sent_at": "2026-12-30 09:35",
+      "image_file": "146752.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/146752.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/146752.jpg",
+        "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_print.jpg"
+      ]
+    },
+    {
+      "id": 160289,
+      "title_zh": "Portrait of Lisa Colt Curtis",
+      "title_en": "Portrait of Lisa Colt Curtis",
+      "artist_zh": "约翰·辛格·萨金特",
+      "artist_en": "John Singer Sargent",
+      "year": "1898",
+      "technique": "oil on canvas",
+      "details_url": "https://clevelandart.org/art/1998.168",
+      "sent_at": "2026-12-30 08:26",
+      "image_file": "160289.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/160289.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/160289.jpg",
+        "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_print.jpg"
+      ]
+    },
+    {
+      "id": 144732,
+      "title_zh": "Storm in the Mountains",
+      "title_en": "Storm in the Mountains",
+      "artist_zh": "弗雷德里克·埃德温·丘奇",
+      "artist_en": "Frederic Edwin Church",
+      "year": "1847",
+      "technique": "oil on canvas",
+      "details_url": "https://clevelandart.org/art/1969.52",
+      "sent_at": "2026-12-30 00:51",
+      "image_file": "144732.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/144732.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/144732.jpg",
+        "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg"
+      ]
+    }
+  ]
+}
