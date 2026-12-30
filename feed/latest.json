@@ -1,9 +1,27 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30 09:55",
+  "updated_at": "2026-12-30 12:07",
   "repo": "duancqing/art-wallpaper-feed",
-  "count": 5,
+  "count": 6,
   "items": [
+    {
+      "id": 135173,
+      "title_zh": "The Brook",
+      "title_en": "The Brook",
+      "artist_zh": "保罗·塞尚",
+      "artist_en": "Paul Cezanne",
+      "year": "c. 1895–1900",
+      "technique": "oil on fabric",
+      "details_url": "https://clevelandart.org/art/1958.20",
+      "sent_at": "2026-12-30 12:07",
+      "image_file": "135173.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/135173.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/135173.jpg",
+        "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg"
+      ]
+    },
     {
       "id": 135336,
       "title_zh": "Berthe Morisot with a Muff",
@@ -17,8 +35,8 @@
       "image_file": "135336.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/135336.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/135336.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/135336.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/135336.jpg",
         "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg"
       ]
     },
@@ -35,8 +53,8 @@
       "image_file": "142298.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/142298.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/142298.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/142298.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/142298.jpg",
         "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg"
       ]
     },
@@ -53,8 +71,8 @@
       "image_file": "146752.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/146752.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/146752.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/146752.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/146752.jpg",
         "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_print.jpg"
       ]
     },
@@ -71,8 +89,8 @@
       "image_file": "160289.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/160289.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/160289.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/160289.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/160289.jpg",
         "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_print.jpg"
       ]
     },
@@ -89,8 +107,8 @@
       "image_file": "144732.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/144732.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/df6747515e6e640a61d8c335a63a99eaaeba2a51/feed/images/144732.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/144732.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/d19cfa90df8901dd92b43705f245b1880b49e709/feed/images/144732.jpg",
         "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg"
       ]
     }
