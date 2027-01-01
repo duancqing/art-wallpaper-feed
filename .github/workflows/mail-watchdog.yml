@@ -1,0 +1,22 @@
+name: Mail Dispatcher Watchdog
+# 定时/手动检查两条叫号链是否存活；任一链无活跃运行时立即重新拉起。
+# 公开仓库执行，单次仅几秒，不消耗私有仓库额度。
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check and revive dead chains
+        env:
+          DISPATCH_PAT: ${{ secrets.DISPATCH_PAT }}
+        run: python3 mail_dispatcher.py --watchdog
