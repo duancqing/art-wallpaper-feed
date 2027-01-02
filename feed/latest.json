@@ -1,9 +1,29 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02 11:31",
+  "updated_at": "2027-01-02 17:31",
   "repo": "duancqing/art-wallpaper-feed",
-  "count": 13,
+  "count": 14,
   "items": [
+    {
+      "id": 139746,
+      "title_zh": "竹石幽兰",
+      "title_en": "Bamboo, Rocks, and Lonely Orchids",
+      "artist_zh": "赵孟頫",
+      "artist_en": "Zhao Mengfu",
+      "year": "1271–1368",
+      "technique": "Handscroll; ink on paper",
+      "details_url": "https://clevelandart.org/art/1963.515",
+      "sent_at": "2027-01-02 17:31",
+      "image_file": "139746.jpg",
+      "print_url": "https://openaccess-cdn.clevelandart.org/1963.515/1963.515_print.jpg",
+      "image_urls": [
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/139746.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/139746.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/139746.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/139746.jpg",
+        "https://openaccess-cdn.clevelandart.org/1963.515/1963.515_print.jpg"
+      ]
+    },
     {
       "id": 95272,
       "title_zh": "《安提布的园丁之家》",
@@ -17,10 +37,10 @@
       "image_file": "95272.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/95272.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/95272.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/95272.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/95272.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/95272.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/95272.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/95272.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/95272.jpg",
         "https://openaccess-cdn.clevelandart.org/1916.1044/1916.1044_print.jpg"
       ]
     },
@@ -37,10 +57,10 @@
       "image_file": "138369.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1962.3/1962.3_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/138369.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/138369.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/138369.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/138369.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/138369.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/138369.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/138369.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/138369.jpg",
         "https://openaccess-cdn.clevelandart.org/1962.3/1962.3_print.jpg"
       ]
     },
@@ -57,10 +77,10 @@
       "image_file": "112856.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1931.449/1931.449_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/112856.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/112856.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/112856.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/112856.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/112856.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/112856.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/112856.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/112856.jpg",
         "https://openaccess-cdn.clevelandart.org/1931.449/1931.449_print.jpg"
       ]
     },
@@ -77,10 +97,10 @@
       "image_file": "127746.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1950.400/1950.400_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/127746.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/127746.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/127746.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/127746.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/127746.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/127746.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/127746.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/127746.jpg",
         "https://openaccess-cdn.clevelandart.org/1950.400/1950.400_print.jpg"
       ]
     },
@@ -97,10 +117,10 @@
       "image_file": "134620.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1957.150/1957.150_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/134620.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/134620.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/134620.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/134620.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/134620.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/134620.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/134620.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/134620.jpg",
         "https://openaccess-cdn.clevelandart.org/1957.150/1957.150_print.jpg"
       ]
     },
@@ -117,10 +137,10 @@
       "image_file": "129386.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1952.222/1952.222_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/129386.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/129386.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/129386.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/129386.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/129386.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/129386.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/129386.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/129386.jpg",
         "https://openaccess-cdn.clevelandart.org/1952.222/1952.222_print.jpg"
       ]
     },
@@ -137,10 +157,10 @@
       "image_file": "142311.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1966.14/1966.14_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142311.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142311.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142311.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142311.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142311.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142311.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142311.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142311.jpg",
         "https://openaccess-cdn.clevelandart.org/1966.14/1966.14_print.jpg"
       ]
     },
@@ -157,10 +177,10 @@
       "image_file": "135173.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135173.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135173.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135173.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135173.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135173.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135173.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135173.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135173.jpg",
         "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg"
       ]
     },
@@ -177,10 +197,10 @@
       "image_file": "135336.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135336.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135336.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135336.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/135336.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135336.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135336.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135336.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/135336.jpg",
         "https://openaccess-cdn.clevelandart.org/1958.34/1958.34_print.jpg"
       ]
     },
@@ -197,10 +217,10 @@
       "image_file": "142298.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142298.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142298.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142298.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/142298.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142298.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142298.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142298.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/142298.jpg",
         "https://openaccess-cdn.clevelandart.org/1966.13/1966.13_print.jpg"
       ]
     },
@@ -217,10 +237,10 @@
       "image_file": "146752.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/146752.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/146752.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/146752.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/146752.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/146752.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/146752.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/146752.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/146752.jpg",
         "https://openaccess-cdn.clevelandart.org/1972.19/1972.19_print.jpg"
       ]
     },
@@ -237,10 +257,10 @@
       "image_file": "160289.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/160289.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/160289.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/160289.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/160289.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/160289.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/160289.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/160289.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/160289.jpg",
         "https://openaccess-cdn.clevelandart.org/1998.168/1998.168_print.jpg"
       ]
     },
@@ -257,10 +277,10 @@
       "image_file": "144732.jpg",
       "print_url": "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg",
       "image_urls": [
-        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/144732.jpg",
-        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/144732.jpg",
-        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/144732.jpg",
-        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/40d240e0ac6bcd97b4b7c651c04d0872607ff1a8/feed/images/144732.jpg",
+        "https://cdn.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/144732.jpg",
+        "https://fastly.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/144732.jpg",
+        "https://gcore.jsdelivr.net/gh/duancqing/art-wallpaper-feed@ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/144732.jpg",
+        "https://raw.githubusercontent.com/duancqing/art-wallpaper-feed/ce65334d6f78328358ff99de2ee9061c57b754c9/feed/images/144732.jpg",
         "https://openaccess-cdn.clevelandart.org/1969.52/1969.52_print.jpg"
       ]
     }
